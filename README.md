@@ -1,6 +1,6 @@
 Software engineer in Utrecht. I mostly work on backends, distributed systems and applied AI.
 
-Previously at CERN, Tesla and Gemini Security, and CTO at Robotics Europe before that. Finishing an MSc in Computer Science at UniMi and starting one in AI at Utrecht University.
+Previously at CERN, Tesla and Gemini Security. Before that I worked on BurstAIO and MintechBots. Finishing an MSc in Computer Science at UniMi and starting one in AI at Utrecht University.
 
 Some things I've made:
 
